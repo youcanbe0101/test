@@ -1,0 +1,44 @@
+{
+  "collection": {
+    "output_directory": "data",
+    "save_formats": ["json", "csv"],
+    "max_posts_per_source": 20
+  },
+  "scheduler": {
+    "enabled": false,
+    "interval_hours": 24,
+    "run_on_start": true
+  },
+  "sources": [
+    {
+      "name": "AWS Blog - re:Invent",
+      "url": "https://aws.amazon.com/blogs/aws/category/events/reinvent/",
+      "enabled": true
+    },
+    {
+      "name": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/",
+      "enabled": true
+    },
+    {
+      "name": "AWS re:Invent Main",
+      "url": "https://aws.amazon.com/events/reinvent/",
+      "enabled": true
+    }
+  ],
+  "filters": {
+    "keywords": [
+      "reinvent",
+      "re:invent",
+      "reinvent 2025",
+      "re:invent 2025"
+    ],
+    "include_recent_posts": true,
+    "recent_months": 2
+  },
+  "network": {
+    "timeout_seconds": 30,
+    "retry_attempts": 3,
+    "delay_between_requests": 1
+  }
+}
